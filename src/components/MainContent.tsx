@@ -2,7 +2,7 @@
 
 export const MainContent = () => {
   return (
-    <main className='relative bottom-0 md:bottom-[200px] z-1 mt-10 md:mt-0'>
+    <main className='relative bottom-0 bottom-[170px] z-1 mt-10 md:mt-0'>
       <div className="container mx-auto px-4">
         <div className="w-full min-h-[300px] md:h-[367px] bg-cover bg-center bg-no-repeat bg-[url(/public/MARS.png)] object-cover rounded-2xl md:rounded-none">
           <div className="container mx-auto px-4 h-full flex items-center justify-center">
